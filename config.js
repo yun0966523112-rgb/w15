@@ -12,7 +12,7 @@ const CONFIG = {
 
   // ③ Teachable Machine 的模型連結
   //    範例："https://teachablemachine.withgoogle.com/models/xxxxxxxxx/"
-  模型連結: "https://teachablemachine.withgoogle.com/models/0va39LBFt/",
+  模型連結: "https://teachablemachine.withgoogle.com/models/0va39LBFt/"
 
   // ④ 告訴 AI 它要扮演什麼角色
   AI角色: "你是親切的生活小幫手，用簡單的話向長輩說明。",
